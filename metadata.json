@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Resume Analyzer",
+  "description": "An application that provides instant, AI-powered feedback on resumes to help job seekers improve their chances of landing interviews. It uses Google's Gemini AI to analyze resume content and provide actionable suggestions.",
+  "requestFramePermissions": []
+}
